@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cool Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+        </nav>
+    </header>
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight"></span>
+                <img src="../173271ce-3b3c-4527-a52b-96b13518dd8c (1).jpg" alt="Jairus Amodia" class="hero-img">
+            </h1>
+            <p>Creative Developer & Designer</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>Hi I'm jairus and I love to explore new ideas and create cool stuff like coding , problem solving , I'm am now in grade 12 and I'm spending my time learning and developing in programming
+    </section>
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <div class="project-card">
+                <img src="images/images.png" alt="Project 1">
+                <div class="project-info">
+                    <h3>Project One</h3>
+                    <p>This is my project one </p>
+                    <button id="show-images-btn" class="btn">Show Image</button>
+                </div>
+            </div>
+            <!-- Popup Modal for images.png -->
+            <div id="images-modal" class="modal">
+                <span class="close">&times;</span>
+                <img class="modal-content" src="images/images.png" alt="Project One Image">
+            </div>
+            </div>
+            <div class="project-card">
+                
+                <div class="project-info">
+                    <h3>Project Two</h3>
+                    <p>This is my project two</p>
+                    <button src="images.png" id="show-amodia-btn" class="btn">Show Image</button>
+                    <img class="modal-content" id="amodia-img" src="amodia.png" alt="Amodia Image">
+                </div>
+            </div>
+            <!-- Popup Modal for Amodia Image -->
+            <div id="amodia-modal" class="modal">
+                <span class="close">&times;</span>
+                <img class="modal-content" id="amodia-img" src="amodia.png" alt="Amodia Image">
+            </div>
+            </div>
+            <div class="project-card">
+                <img src="d40820de-401a-4281-974d-80d27d23681e.png" alt="Project 3">
+                <div class="project-info">
+                    <h3>Project Three</h3>
+                    <p>This is my project three</p>
+                    <button id="show-cv-btn" class="btn">Show Image</button>
+                    
+                </div>
+            </div>
+        </div>
+        <!-- Popup Modal for CV Image -->
+        <div id="cv-modal" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="cv-img" src="d40820de-401a-4281-974d-80d27d23681e.png" alt="CV Image">
+        </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+    <footer>
+        <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
